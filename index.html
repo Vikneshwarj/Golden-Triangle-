@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#172554">
+<meta name="description" content="Interactive Golden Triangle travel itinerary for 26–31 December 2026.">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>Golden Triangle • Travel Playbook</title>
+<style>
+:root{--navy:#172554;--blue:#1d4ed8;--gold:#eab308;--ink:#172033;--muted:#64748b;--paper:#f5f7fb;--card:#fff;--line:#e2e8f0;--green:#15803d;--amber:#b45309}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{background:linear-gradient(135deg,#172554,#1e40af 65%,#7c2d12);color:white;padding:26px 18px 22px;border-radius:0 0 26px 26px}
+.wrap{max-width:920px;margin:auto}.eyebrow{font-size:12px;letter-spacing:.13em;text-transform:uppercase;opacity:.8;font-weight:700}
+h1{font-size:clamp(28px,6vw,42px);line-height:1.08;margin:8px 0}.sub{opacity:.86;margin:0}.heroStats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:20px}
+.stat{background:#ffffff18;border:1px solid #ffffff35;border-radius:13px;padding:10px}.stat b{display:block;font-size:20px}.stat span{font-size:11px;opacity:.8}
+nav{position:sticky;top:0;z-index:5;background:#f5f7fbeF;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);overflow:auto;white-space:nowrap;padding:9px max(14px,calc((100vw - 920px)/2))}
+nav a{display:inline-block;text-decoration:none;color:var(--navy);font-weight:700;font-size:13px;padding:8px 11px;border-radius:20px}nav a:hover{background:#dbeafe}
+main{padding:18px 14px 60px}.section{margin:0 auto 18px;max-width:920px;scroll-margin-top:66px}
+h2{font-size:21px;margin:0 0 12px;color:var(--navy)}h3{font-size:16px;margin:0 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:16px;margin:10px 0;box-shadow:0 4px 16px #0f172a08}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.pill{display:inline-block;padding:3px 9px;border-radius:99px;background:#dbeafe;color:#1e40af;font-size:11px;font-weight:800}
+.pill.green{background:#dcfce7;color:#166534}.pill.amber{background:#fef3c7;color:#92400e}
+.muted{color:var(--muted)}.small{font-size:12px}.big{font-size:24px;font-weight:850;letter-spacing:-.03em}
+.day{border-left:4px solid var(--blue);padding-left:13px}.day + .day{margin-top:16px}
+ul{padding-left:20px;margin:8px 0}li{margin:5px 0}
+.row{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.row strong{display:block}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{text-align:left;padding:9px 7px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
+.checklist label{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #f1f5f9}.checklist input{width:19px;height:19px;accent-color:var(--green);flex:0 0 auto;margin-top:1px}.checklist input:checked+span{text-decoration:line-through;color:#94a3b8}
+.progress{height:7px;background:#e2e8f0;border-radius:20px;overflow:hidden;margin:8px 0 12px}.progress>i{display:block;height:100%;background:var(--green);width:0}
+button{border:0;border-radius:11px;padding:10px 13px;font-weight:750;background:var(--navy);color:white;cursor:pointer}button.secondary{background:#e2e8f0;color:var(--navy)}button:active{transform:scale(.98)}
+.note{background:#fffbeb;border:1px solid #fde68a;border-radius:13px;padding:12px;color:#78350f;font-size:13px}
+.callout{background:#eff6ff;border:1px solid #bfdbfe;border-radius:13px;padding:12px;font-size:13px}
+details{border-top:1px solid var(--line);padding:11px 0}summary{font-weight:750;cursor:pointer;color:var(--navy)}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:24px}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.heroStats{gap:6px}.stat{padding:8px}.stat b{font-size:17px}.grid3{gap:6px}.card{padding:14px}}
+@media print{nav,.noPrint,button{display:none!important}body{background:white}.card{box-shadow:none;break-inside:avoid}header{border-radius:0}.section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <div class="eyebrow">Sweena Holidays • Pondicherry</div>
+ <h1>Golden Triangle<br>Travel Playbook</h1>
+ <p class="sub">Delhi · Agra · Jaipur | 26–31 December 2026</p>
+ <div class="heroStats">
+  <div class="stat"><b>6 days</b><span>Trip window</span></div>
+  <div class="stat"><b>4 nights</b><span>Hotel stays</span></div>
+  <div class="stat"><b>3 cities</b><span>Golden Triangle</span></div>
+ </div>
+</div></header>
+<nav>
+ <a href="#overview">Overview</a><a href="#timeline">Itinerary</a><a href="#flight">Flight</a><a href="#hotels">Hotels</a><a href="#places">Places</a><a href="#weather">Weather</a><a href="#packing">Packing</a><a href="#questions">Confirmations</a>
+</nav>
+<main>
+<section id="overview" class="section">
+ <h2>Trip at a glance</h2>
+ <div class="card">
+  <div class="grid">
+   <div><span class="muted small">Departure pickup</span><strong>26 Dec · 4:00 PM</strong><span class="small">Rajiv Gandhi Women & Child Hospital, 100 Feet Road, Pondicherry</span></div>
+   <div><span class="muted small">Outbound flight</span><strong>Air India AI 2504</strong><span class="small">Chennai → Delhi · overnight</span></div>
+   <div><span class="muted small">Delhi arrival</span><strong>27 Dec · 1:10 AM</strong><span class="small">As stated by tour operator</span></div>
+   <div><span class="muted small">Return journey</span><strong><span class="pill amber">Not yet supplied</span></strong><span class="small">31 Dec transport / flight details pending</span></div>
+  </div>
+ </div>
+ <div class="callout"><b>How to use:</b> Tick packing and confirmation items as you complete them. Your progress is saved on this device. Use “Print / Save PDF” for an offline paper copy.</div>
+</section>
+
+<section id="timeline" class="section">
+ <h2>Day-by-day itinerary</h2>
+ <div class="card">
+  <div class="day"><span class="pill">SAT · 26 DEC</span><h3>Departure: Pondicherry → Chennai → Delhi</h3>
+   <ul><li><b>4:00 PM:</b> Bus pickup in Pondicherry. Arrive at least 15 minutes early.</li><li><b>7:30 PM:</b> Expected Chennai Airport arrival.</li><li>Mini dinner: 3 idlis, 1 chapati and onion thokku.</li><li><b>10:15 PM:</b> AI 2504 scheduled departure.</li><li>Onboard meal expected around 11 PM, per operator.</li></ul>
+  </div>
+  <div class="day"><span class="pill green">SUN · 27 DEC</span><h3>Delhi arrival → Agra</h3>
+   <ul><li><b>1:10 AM:</b> Scheduled Delhi arrival; collect baggage.</li><li><b>2:30 AM:</b> Tour bus departure to Agra.</li><li>Drop luggage; limited shared freshening-up rooms, separately for men and women.</li><li>Breakfast, then Agra Fort and Taj Mahal.</li><li>Lunch at own expense; return to hotel in evening.</li><li>Terro Hotels check-in, dinner and overnight stay.</li></ul>
+  </div>
+  <div class="day"><span class="pill green">MON · 28 DEC</span><h3>Agra → Fatehpur Sikri → Jaipur</h3>
+   <ul><li>Breakfast and checkout.</li><li>Fatehpur Sikri, Buland Darwaza and Panch Mahal.</li><li>Lunch at own expense; continue to Jaipur.</li><li>Birla Mandir and Albert Hall Museum photo stop.</li><li>7 Apple Hotel check-in, dinner and overnight stay.</li></ul>
+  </div>
+  <div class="day"><span class="pill green">TUE · 29 DEC</span><h3>Full-day Jaipur sightseeing</h3>
+   <b>Morning</b><ul><li>Amber Fort and Sheesh Mahal.</li><li>Jal Mahal photo stop.</li><li>Hawa Mahal photo stop.</li></ul>
+   <b>Afternoon</b><ul><li>Lunch at own expense.</li><li>City Palace and Jantar Mantar.</li><li>Jaipur local market and shopping.</li><li>Return to hotel, dinner and overnight stay.</li></ul>
+  </div>
+  <div class="day"><span class="pill green">WED · 30 DEC</span><h3>Jaipur → Delhi sightseeing</h3>
+   <ul><li>Early breakfast and checkout.</li><li>Travel to Delhi; lunch at own expense.</li><li>Rashtrapati Bhavan and Parliament House drive-past.</li><li>India Gate and Qutub Minar.</li><li>Hotel Z Suites check-in, dinner and overnight stay.</li></ul>
+  </div>
+  <div class="day"><span class="pill amber">THU · 31 DEC</span><h3>Checkout and return journey</h3>
+   <ul><li>Return flight / transport, checkout time and meals are not yet provided.</li></ul>
+  </div>
+ </div>
+</section>
+
+<section id="flight" class="section">
+ <h2>Outbound flight</h2>
+ <div class="card">
+  <span class="pill">Operator-provided schedule</span>
+  <h3 style="font-size:22px;margin:8px 0">Air India · AI 2504</h3>
+  <div class="grid">
+   <div><span class="muted small">FROM · 26 DEC</span><div class="big">10:15 PM</div><b>Chennai (MAA)</b></div>
+   <div><span class="muted small">TO · 27 DEC</span><div class="big">1:10 AM</div><b>Delhi (DEL)</b></div>
+  </div>
+  <hr style="border:0;border-top:1px solid var(--line);margin:15px 0">
+  <p><b>Expected flight duration:</b> around 2 hr 55 min, based on the supplied schedule.</p>
+  <p><b>Terminals / aircraft:</b> Not confirmed by the tour documents. Check your ticket and airline updates.</p>
+  <div class="note"><b>Flight verification:</b> The times above are from the tour operator's message. Confirm the flight number, date, terminals, baggage allowance and PNR against the actual Air India booking before departure.</div>
+ </div>
+ <div class="card"><h3>Departure-night sequence</h3><table><tr><th>Time</th><th>Plan</th></tr><tr><td>4:00 PM</td><td>Pondicherry pickup</td></tr><tr><td>7:30 PM</td><td>Expected Chennai Airport arrival</td></tr><tr><td>10:15 PM</td><td>Flight departure</td></tr><tr><td>1:10 AM</td><td>Delhi arrival, next day</td></tr><tr><td>2:30 AM</td><td>Tour bus leaves for Agra</td></tr></table></div>
+</section>
+
+<section id="hotels" class="section">
+ <h2>Accommodation</h2>
+ <div class="card"><div class="row"><h3>Agra · Terro Hotels</h3><span class="pill green">1 night</span></div><p>Check-in: 27 Dec · Check-out: 28 Dec</p><p class="muted small">Morning freshening-up rooms are limited and separate from evening individual room allocation.</p></div>
+ <div class="card"><div class="row"><h3>Jaipur · 7 Apple Hotel, Jal Mahal</h3><span class="pill green">2 nights</span></div><p>Check-in: 28 Dec · Check-out: 30 Dec</p></div>
+ <div class="card"><div class="row"><h3>Delhi · Hotel Z Suites, Mahipalpur</h3><span class="pill green">1 night</span></div><p>Check-in: 30 Dec · Check-out: 31 Dec</p></div>
+ <p class="muted small">Exact street addresses, phone numbers and room-sharing details were not included in the supplied material.</p>
+</section>
+
+<section id="places" class="section">
+ <h2>Sightseeing reference</h2>
+ <div class="card"><h3>Agra</h3><ul><li><b>Agra Fort:</b> Historic Mughal fort and palace complex.</li><li><b>Taj Mahal:</b> White-marble mausoleum and major Agra highlight.</li></ul></div>
+ <div class="card"><h3>Fatehpur Sikri</h3><ul><li><b>Fatehpur Sikri:</b> Former Mughal capital established by Akbar.</li><li><b>Buland Darwaza:</b> Monumental gateway.</li><li><b>Panch Mahal:</b> Five-storeyed palace structure.</li></ul></div>
+ <div class="card"><h3>Jaipur</h3><ul><li><b>Birla Mandir:</b> White marble temple.</li><li><b>Albert Hall Museum:</b> Evening photo stop.</li><li><b>Amber Fort / Sheesh Mahal:</b> Fort and mirror palace.</li><li><b>Jal Mahal / Hawa Mahal:</b> Photo stops.</li><li><b>City Palace / Jantar Mantar:</b> Heritage and astronomy sites.</li><li><b>Local market:</b> Handicrafts, jewellery, textiles and souvenirs.</li></ul></div>
+ <div class="card"><h3>Delhi</h3><ul><li><b>Rashtrapati Bhavan:</b> Drive-past.</li><li><b>Parliament House:</b> Drive-past.</li><li><b>India Gate:</b> Planned sightseeing stop.</li><li><b>Qutub Minar:</b> Planned sightseeing stop.</li></ul></div>
+</section>
+
+<section id="weather" class="section">
+ <h2>Weather & clothing</h2>
+ <div class="note">These are estimates supplied by the tour operator, not a verified forecast for the travel dates. Recheck closer to departure.</div>
+ <div class="card"><table><tr><th>City</th><th>Daytime high</th><th>Night low</th></tr><tr><td>Agra</td><td>25°C</td><td>13°C</td></tr><tr><td>Jaipur</td><td>22°C</td><td>8–9°C</td></tr><tr><td>Delhi</td><td>19–20°C</td><td>7–8°C</td></tr></table></div>
+ <div class="card"><h3>Layering plan</h3><ul><li>Thermal upper and lower layers (operator recommends two sets).</li><li>Sweater or winter jacket.</li><li>Woollen cap, muffler and warm socks.</li><li>Comfortable closed shoes with non-slip soles.</li><li>Lip balm and moisturiser.</li></ul></div>
+</section>
+
+<section id="packing" class="section">
+ <h2>Interactive packing checklist</h2>
+ <div class="card checklist">
+  <div class="row"><b>Progress</b><b id="packCount">0 / 17</b></div><div class="progress"><i id="packBar"></i></div>
+  <h3>Documents & essentials</h3>
+  <label><input type="checkbox" data-pack><span>Original Aadhaar card</span></label>
+  <label><input type="checkbox" data-pack><span>Flight ticket / boarding pass and tour details</span></label>
+  <label><input type="checkbox" data-pack><span>Personal medicines / medical kit</span></label>
+  <h3>Clothing</h3>
+  <label><input type="checkbox" data-pack><span>Clothes and innerwear</span></label>
+  <label><input type="checkbox" data-pack><span>Two sets of thermal innerwear</span></label>
+  <label><input type="checkbox" data-pack><span>Winter jacket / sweater</span></label>
+  <label><input type="checkbox" data-pack><span>Woollen cap and muffler</span></label>
+  <label><input type="checkbox" data-pack><span>Warm socks</span></label>
+  <label><input type="checkbox" data-pack><span>Comfortable closed shoes</span></label>
+  <h3>Toiletries & electronics</h3>
+  <label><input type="checkbox" data-pack><span>Toothbrush and toothpaste</span></label>
+  <label><input type="checkbox" data-pack><span>Mobile charger</span></label>
+  <label><input type="checkbox" data-pack><span>Power bank (cabin baggage)</span></label>
+  <h3>Travel convenience</h3>
+  <label><input type="checkbox" data-pack><span>Empty water bottle and hot-water flask</span></label>
+  <label><input type="checkbox" data-pack><span>Snacks / biscuits</span></label>
+  <label><input type="checkbox" data-pack><span>Separate winter-clothing bag</span></label>
+  <label><input type="checkbox" data-pack><span>Extra covers / polybags</span></label>
+  <label><input type="checkbox" data-pack><span>Scissors, blade or razor packed in check-in baggage only, subject to airline rules</span></label>
+  <button class="secondary" id="resetPack">Reset packing list</button>
+ </div>
+ <div class="card"><h3>Baggage guidance from operator</h3><div class="grid"><div><div class="big">15 kg</div><span class="muted small">Check-in per person</span></div><div><div class="big">7 kg</div><span class="muted small">Hand baggage per person</span></div></div><p class="small muted">Verify actual allowance on the Air India ticket. Power banks must remain in cabin baggage and comply with airline limits.</p></div>
+</section>
+
+<section id="questions" class="section">
+ <h2>Outstanding confirmations</h2>
+ <div class="card checklist">
+  <p class="muted small">Tick each item once the tour operator confirms it. Your selections are saved on this device.</p>
+  <div class="row"><b>Resolved</b><b id="qCount">0 / 8</b></div><div class="progress"><i id="qBar"></i></div>
+  <label><input type="checkbox" data-q><span>Return flight / transport details for 31 December</span></label>
+  <label><input type="checkbox" data-q><span>31 December checkout time and airport transfer</span></label>
+  <label><input type="checkbox" data-q><span>Breakfast / meal arrangements on 31 December</span></label>
+  <label><input type="checkbox" data-q><span>Monument entry tickets included or excluded</span></label>
+  <label><input type="checkbox" data-q><span>Exact hotel addresses and contact numbers</span></label>
+  <label><input type="checkbox" data-q><span>Air India PNR and exact flight details verified</span></label>
+  <label><input type="checkbox" data-q><span>Room-sharing and room-allocation arrangements</span></label>
+  <label><input type="checkbox" data-q><span>Additional charges for guides, transport or optional activities</span></label>
+ </div>
+ <div class="card"><h3>Trip notes</h3><textarea id="notes" style="width:100%;min-height:125px;border:1px solid var(--line);border-radius:10px;padding:11px;font:inherit" placeholder="Add PNR, hotel phone numbers, return flight, group contact, expenses..."></textarea><p class="muted small">Notes are stored locally in this browser on this device.</p></div>
+</section>
+
+<section class="section">
+ <h2>Practical reminders</h2>
+ <div class="card"><ul><li>Day 1 is demanding: overnight flight, road transfer and sightseeing.</li><li>Keep a small freshening-up kit and change of clothes accessible in Agra.</li><li>Jaipur's 29 December schedule is packed; shopping may need to be flexible.</li><li>Do not assume the Jaipur–Delhi transfer time or sightseeing arrival time without the operator's timings.</li><li>Keep winter layers in your day bag for early mornings and evenings.</li><li>Lunches are at personal expense on 27–30 December.</li></ul></div>
+</section>
+</main>
+<footer>Golden Triangle Travel Playbook · Prepared from tour details supplied by the traveller.<br>Check airline, hotel and operator confirmations before travel.</footer>
+<script>
+const STORE='golden-triangle-2026-v1';
+function load(){try{return JSON.parse(localStorage.getItem(STORE)||'{}')}catch(e){return {}}}
+let state=load();
+function save(){localStorage.setItem(STORE,JSON.stringify(state))}
+function wireGroup(selector,key,countId,barId){
+ const boxes=[...document.querySelectorAll(selector)];
+ boxes.forEach((b,i)=>{b.checked=!!(state[key]||[])[i];b.addEventListener('change',()=>{state[key]=boxes.map(x=>x.checked);save();update()})});
+ function update(){let n=boxes.filter(x=>x.checked).length;document.getElementById(countId).textContent=`${n} / ${boxes.length}`;document.getElementById(barId).style.width=(n/boxes.length*100)+'%'}
+ update();return update;
+}
+const up1=wireGroup('[data-pack]','packing','packCount','packBar');
+const up2=wireGroup('[data-q]','questions','qCount','qBar');
+document.getElementById('resetPack').addEventListener('click',()=>{document.querySelectorAll('[data-pack]').forEach(x=>x.checked=false);state.packing=[];save();up1()});
+const notes=document.getElementById('notes');notes.value=state.notes||'';notes.addEventListener('input',()=>{state.notes=notes.value;save()});
+if('serviceWorker' in navigator && location.protocol!=='file:'){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}))}
+</script>
+</body></html>
