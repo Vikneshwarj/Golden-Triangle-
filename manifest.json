@@ -1,11 +1,11 @@
 {
-  "name": "Golden Triangle Travel Playbook",
+  "name": "Golden Triangle Live Travel Playbook",
   "short_name": "Golden Triangle",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f5f7fb",
-  "theme_color": "#172554",
+  "background_color": "#f3f5f9",
+  "theme_color": "#14264d",
   "icons": [
     {
       "src": "icon.svg",
